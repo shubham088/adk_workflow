@@ -1,4 +1,4 @@
 # Agent Workflow
 
 
-![alt text](image-1.png)
+![alt text](workflow_structure.jpg)
